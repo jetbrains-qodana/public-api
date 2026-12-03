@@ -1,7 +1,7 @@
 openapi: 3.1.1
 info:
   title: Qodana Public API
-  version: 1.50.0-82
+  version: 1.50.0-83
 paths:
   /public/organizations/users:
     get:
